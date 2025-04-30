@@ -16,11 +16,33 @@ Day4:
 ### Worked on
 Member A.G.:
 
-Day1:
+Day1: 
+- updated storeBuffer function in MzML.cpp 
+- experimented with filtering-streambuf in writeTo function
+- wrote a lambda function in writeTo too write the full MzML XML file to any ostream
+Major commits: 
+https://github.com/OpenMS/OpenMS/commit/b5c32708ed5520c289722c5a094e002a3b40d866
+https://github.com/OpenMS/OpenMS/commit/f2e4ce21678c5ca20c29a6d41907328e159b0921
+https://github.com/OpenMS/OpenMS/commit/bad5bf3813b9bea87575e681403c3961497446b9
+https://github.com/OpenMS/OpenMS/commit/24ef6c2d70efde49f07fe5ceea48e09d8dfc8009
+https://github.com/OpenMS/OpenMS/commit/7a0327a4c84ea490d6ee6ebfa949ec3b56af3fe5
 
-Day2:
+Day2: 
+- experimented with zlib in writeTo for compression (forgot to commit)
+- updated writeTo, store and storeBuffer (https://github.com/OpenMS/OpenMS/commit/2e2b6a84e97036bf53c498b1105ed8e74b7da949) 
 
-Day3:
+ Day3: 
+- tried temporary buffer approach in writeTo(compression seemed to work but got issues related to buffer sizes)
+-  tried different approaches without using temporary buffer but the compression did not work
+-  switched to temporary buffer, used tempfile in storeBuffer to avoid issues related to buffer 
+   sizes, reverted it when that did not work either
+Major commits: 
+https://github.com/OpenMS/OpenMS/commit/bdb11c23a08a6712dc8e46d9422f982c42f9323e
+https://github.com/OpenMS/OpenMS/commit/077641e25cfcaa839edf03b702a8970c41e43c02
+https://github.com/OpenMS/OpenMS/commit/597c82c357d2c6148c6a3416cf09c8152a2af3eb
+https://github.com/OpenMS/OpenMS/commit/597c82c357d2c6148c6a3416cf09c8152a2af3eb
+https://github.com/OpenMS/OpenMS/commit/43100bdf0cbb6104e47360c7bfbb9911089c6f63
+https://github.com/OpenMS/OpenMS/commit/d21667a950a146b5532958307758411b9fff1f4f
 
 Day4:
 
