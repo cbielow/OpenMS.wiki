@@ -36,7 +36,7 @@ Day2:
  Day3: 
 - tried temporary buffer approach in writeTo(compression seemed to work but got issues related to buffer sizes)
 -  tried different approaches without using temporary buffer but the compression did not work
-- - updated the storeBuffer function in test file to check the indices for spectra and chromatograms
+-  updated the storeBuffer function in test file to check the indices for spectra and chromatograms
 -  switched to temporary buffer, used tempfile in storeBuffer to avoid issues related to buffer sizes, reverted it when that did not work either
 
 
