@@ -5,12 +5,30 @@ Goals for this week: <PLEASE ADD>
 ### Worked on
 Member N.B.:
 
-Day1:
+Day1: Montag 3h 
+-Aktualisierung repo
+
 
 Day2:
+Dienstag 8h
+Entfernen unnötiger includes wordexp, ~ expand in file path.
+Schreiben auf tmp entfernt wird jetzt direkt in den file geschrieben.
+In files() die Änderungen rückgängig gemacht.
+Kommentare ins Englisch abgeändert.
+Test_true() in MzMLFile_Test angepasst
+Debugger eingerichtet
+Debugging von compress da access error. 
+Testen von Abwandlungen von der lambda Funktion, da Vermutung, dass Access error dort auftritt.
+Code ohne lambda Funktion ausgeführt. 
+—-> Code hat keinen Access error mehr, schreibt .gz, diese ist aber leer. 
+Commit von aktuellem Code
 
-Day3:
-
+Day3: Mittwoch 4h
+Entfernen der lambda Funktion
+3 Versionen probiert mit debugging
+Nach Rücksprache herausgefunden, es werden 2 streams erstellt deshalb .gz file sehr klein/ Access error.
+Code hat segmentation fault 
+Debugger zeigt auf .hpp, Fehler wird aber in der compress Funktion auftreten.
 Day4:
 
 ### Worked on
