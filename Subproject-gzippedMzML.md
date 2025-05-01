@@ -37,7 +37,7 @@ Member A.G.:
 Day1: 
 - updated storeBuffer function in MzML.cpp 
 - experimented with filtering-streambuf in writeTo function
-- wrote a lambda function in writeTo too write the full MzML XML file to any ostream
+- wrote a lambda function in writeTo to write the full MzML XML file to any ostream
 
 Major commits: 
 
