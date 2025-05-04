@@ -115,5 +115,32 @@ https://github.com/OpenMS/OpenMS/commit/597c82c357d2c6148c6a3416cf09c8152a2af3eb
 https://github.com/OpenMS/OpenMS/commit/43100bdf0cbb6104e47360c7bfbb9911089c6f63
 https://github.com/OpenMS/OpenMS/commit/d21667a950a146b5532958307758411b9fff1f4f
 
-Day4:
+Day4 and 5: 
+- tried on-the fly compression approach with and without pointer, added debug in the test file
+- used counter_filter approach instead of tellp() for offsets, reset filter, moved chromatograms and spectra offsets to writeTo
+- modified writeFooter_ in HandlerHelper, storeBuffer and safeParse_ in MZMLFile (compression worked)
+- used counter_filter for compressed and tellp() for uncompressed files
+- moved spectra and chromatogram offsets back to writeSpectrum_ and writeChromatograms_, modified both functions according to the new approach, made debug output conditional in storeBuffer
+(current storeBuffer is implemented to get fixed-sized output files to avoid size related errors but there could be a better way to do it)
 
+Commits: 
+https://github.com/anjag01/OpenMS/commit/755f43b4ff729125639f8ecac91d296954ea3075
+https://github.com/anjag01/OpenMS/commit/9227b48b2268a2bfce6f90928bf957c96ac41c27
+https://github.com/anjag01/OpenMS/commit/330993f238f622ac65475159e42d8c66a0386b37
+https://github.com/anjag01/OpenMS/commit/eb5f07470d210a47ebc1234d8152e9cd94eef6de
+https://github.com/anjag01/OpenMS/commit/a50bf293b3ce6ab7ad28256ebb345aab9c424e97
+https://github.com/anjag01/OpenMS/commit/73491132d8805cba7a1b7f41ea167055c92e7ed9
+https://github.com/anjag01/OpenMS/commit/a5fc8b1aac1c61a45002395e02aade16191b6d10
+https://github.com/anjag01/OpenMS/commit/9f05be9dc5075e828ae95899c773ee42b665584e
+https://github.com/anjag01/OpenMS/commit/1b5b9c99f8206775825141987a4064b954d843e2
+https://github.com/anjag01/OpenMS/commit/3639eb2120aae3820800c929303dd0dab2b50df1
+https://github.com/anjag01/OpenMS/commit/fff6aa845bc3dec8089564b0a17eb04c16f53354
+https://github.com/anjag01/OpenMS/commit/8d005c13948a27cfca338192aa572f1bbde0aabc
+https://github.com/anjag01/OpenMS/commit/27e9db96e396f44358419d27a3858ce01849cc20
+https://github.com/anjag01/OpenMS/commit/51954396fd3d07f6ae9750a4b2fa1cc81741eff5
+https://github.com/anjag01/OpenMS/commit/8c44c0e3e36aa14c3e053c1d6cee4170a2b83f84
+https://github.com/anjag01/OpenMS/commit/f67ceed8afdc52e00c5890296a829fd2636e5ed8
+https://github.com/anjag01/OpenMS/commit/5dc34aac5653e9982c87fc8fed0bb820560f976b
+https://github.com/anjag01/OpenMS/commit/f528e5e3cf669591b2c7a2643cecfbf9ef6f65fa
+https://github.com/anjag01/OpenMS/commit/d43ce1bdde083a169297830b3dc085ba11a48b66
+https://github.com/anjag01/OpenMS/commit/f1b7312b228fc4bf955dc8d02a46101e210ed8d4
