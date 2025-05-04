@@ -59,6 +59,19 @@ Day5: 8h Freitag
 Commits: https://github.com/cbielow/OpenMS/pull/157/commits/d7191d79354ff825626c1ba231eac61f9bffaa49
          https://github.com/cbielow/OpenMS/pull/157/commits/2a0fc3c884e617410f6ad8f8617c8a3e97ece34b
 
+Day6: 8h Sonntag
+*Fehler bei MzMLFile_test: Validation error in file 'MzMLFile_test_1209.tmp.gz'
+*FileConverter: .gz wird erstellt, .gz ist 1.6gb gross von 3.2gb
+*Store index für compress via counter, bei uncompress via tellp(), dafür strategic pattern verwendet
+*Debuggen, da random access error wieder aufgetreteten
+*Access Error konnte behoben werden
+*Mit FileConverter wieder eine .gz erstellbar MzMLFile_test hat selben Fehler wie zu Beginn
+
+Commits:
+
+
+
+
 
 
 
