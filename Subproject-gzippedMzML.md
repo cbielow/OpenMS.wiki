@@ -121,7 +121,7 @@ Day4 and 5:
 - modified writeFooter_ in HandlerHelper, storeBuffer and safeParse_ in MZMLFile (compression worked)
 - used counter_filter for compressed and tellp() for uncompressed files
 - moved spectra and chromatogram offsets back to writeSpectrum_ and writeChromatograms_, modified both functions according to the new approach, made debug output conditional in storeBuffer
-(current storeBuffer is implemented to get fixed-sized output files to avoid size related errors but there could be a better way to do it)
+(current storeBuffer is implemented to get fixed-sized output files in order to avoid size related errors but there could be a better way to do it)
 
 Commits: 
 https://github.com/anjag01/OpenMS/commit/755f43b4ff729125639f8ecac91d296954ea3075
