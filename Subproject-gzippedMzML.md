@@ -5,31 +5,62 @@ Goals for this week: <PLEASE ADD>
 ### Worked on
 Member N.B.:
 
-Day1: Montag 3h 
+Day1: Montag 2h 
 -Aktualisierung repo
 
 
 Day2:
 Dienstag 8h
-Entfernen unnötiger includes wordexp, ~ expand in file path.
-Schreiben auf tmp entfernt wird jetzt direkt in den file geschrieben.
-In files() die Änderungen rückgängig gemacht.
-Kommentare ins Englisch abgeändert.
-Test_true() in MzMLFile_Test angepasst
-Debugger eingerichtet
-Debugging von compress da access error. 
-Testen von Abwandlungen von der lambda Funktion, da Vermutung, dass Access error dort auftritt.
-Code ohne lambda Funktion ausgeführt. 
+* Entfernen unnötiger includes wordexp, ~ expand in file path.
+* Schreiben auf tmp entfernt wird jetzt direkt in den file geschrieben.
+* In files() die Änderungen rückgängig gemacht.
+* Kommentare ins Englisch abgeändert.
+* Test_true() in MzMLFile_Test angepasst
+* Debugger eingerichtet
+* Debugging von compress da access error. 
+* Testen von Abwandlungen von der lambda Funktion, da Vermutung, dass Access error dort auftritt.
+* Code ohne lambda Funktion ausgeführt. 
 —-> Code hat keinen Access error mehr, schreibt .gz, diese ist aber leer. 
 Commit von aktuellem Code
 
 Day3: Mittwoch 4h
-Entfernen der lambda Funktion
-3 Versionen probiert mit debugging
-Nach Rücksprache herausgefunden, es werden 2 streams erstellt deshalb .gz file sehr klein/ Access error.
-Code hat segmentation fault 
-Debugger zeigt auf .hpp, Fehler wird aber in der compress Funktion auftreten.
-Day4:
+* Entfernen der lambda Funktion
+* 3 Versionen probiert mit debugging
+  1. Version mit uniquepointer behalten, da bis dahin beste Ergebnisse
+* Nach Rücksprache herausgefunden, es werden 2 streams erstellt deshalb .gz file sehr klein/ Access error.
+* Code hat segmentation fault 
+* Debugger zeigt auf .hpp, Fehler wird aber in der compress Funktion auftreten.
+
+Commit: https://github.com/cbielow/OpenMS/pull/157/commits/30bb28508d46a7669f67186648f5dd7174f20038
+
+Day4: Donnerstag 5h
+* Erstellen von gstream Beispiel um Aublauf besser zu verstehen.
+* Testen ob auf dem richtigen Stream geschrieben wird
+* flush reimplementiert
+* Debugging von Segmentation Fault und Random Access Error.
+
+Commit:
+
+Day5: 8h Freitag
+* Anjali Unterstützung beim einrichten des Debugger gegeben, Inhalt von launch.json weitergeleitet.
+* Debuggen der aktuellen Version, da wieder Random Access Error, nach Änderungen im Code.
+* nach Rücksprache, Tipp bekommen, es gibt os.tellp() bei Int64 offset = os.tellp() dieses entfernt und auf 0 gesetzt.
+* Code hat keinen Random Access Error mehr, dafür jetzt 
+     1. Validation error in file 'MzMLFile_test_1223.tmp.gz' line 1 column 1: invalid multi-byte sequence
+     2. Error: mzML file does not validate against XML schema 'MzMLFile_test_1223.tmp.gz' invalid file 'MzMLFile_test_1223.tmp.gz' (type: 
+        mzML): failed
+* Implementierung von counter in den Code
+     1. Schwierigkeiten beim einbinden von #include <boost/iostreams/device/counter.hpp> nicht erkannt, stattdesssen #include 
+        <boost/iostreams/filter/counter.hpp> benutzt.
+
+Commits: https://github.com/cbielow/OpenMS/pull/157/commits/d7191d79354ff825626c1ba231eac61f9bffaa49
+         https://github.com/cbielow/OpenMS/pull/157/commits/2a0fc3c884e617410f6ad8f8617c8a3e97ece34b
+
+
+
+
+
+
 
 ### Worked on
 Member A.G.:
