@@ -33,7 +33,7 @@ Day3: Mittwoch 4h
 
 Commit: https://github.com/cbielow/OpenMS/pull/157/commits/30bb28508d46a7669f67186648f5dd7174f20038
 
-Day4: Donnerstag 5h
+Day4: Donnerstag 4h
 * Erstellen von gstream Beispiel um Aublauf besser zu verstehen.
 * Testen ob auf dem richtigen Stream geschrieben wird
 * flush reimplementiert
