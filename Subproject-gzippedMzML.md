@@ -52,6 +52,9 @@ Day5: 8h Freitag
 * Implementierung von counter in den Code
      1. Schwierigkeiten beim einbinden von #include <boost/iostreams/device/counter.hpp> nicht erkannt, stattdesssen #include 
         <boost/iostreams/filter/counter.hpp> benutzt.
+* Code hat aktuell die Fehler:
+     1. Validation error in file 'MzMLFile_test_1223.tmp.gz' line 1 column 1: invalid multi-byte sequence
+     2. Error: mzML file does not validate against XML schema 'MzMLFile_test_1223.tmp.gz' - invalid file 
 
 Commits: https://github.com/cbielow/OpenMS/pull/157/commits/d7191d79354ff825626c1ba231eac61f9bffaa49
          https://github.com/cbielow/OpenMS/pull/157/commits/2a0fc3c884e617410f6ad8f8617c8a3e97ece34b
