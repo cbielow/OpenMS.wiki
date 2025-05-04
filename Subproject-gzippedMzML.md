@@ -117,10 +117,10 @@ https://github.com/OpenMS/OpenMS/commit/d21667a950a146b5532958307758411b9fff1f4f
 
 Day4 and 5: 
 - tried on-the fly compression approach with and without pointer, added debug in the test file
-- used counter_filter approach instead of tellp() for offsets, reset filter, moved chromatograms and spectra offsets to writeTo
-- modified writeFooter_ in HandlerHelper, storeBuffer and safeParse_ in MZMLFile (compression worked)
-- used counter_filter for compressed and tellp() for uncompressed files
-- moved spectra and chromatogram offsets back to writeSpectrum_ and writeChromatograms_, modified both functions according to the new approach, made debug output conditional in storeBuffer
+- used counter_filter approach instead of tellp() for offsets as suggested, reset filter, moved chromatograms and spectra offsets to writeTo
+- modified writeFooter_ in HandlerHelper, storeBuffer and safeParse_ in MzMLFile (compression worked)
+- used counter_filter for compressed and tellp() for uncompressed files as suggested
+- moved spectra and chromatogram offsets back to writeSpectrum_ and writeChromatograms_ as suggested, modified both functions according to the new approach, made debug output conditional in storeBuffer
 (current storeBuffer is implemented to get fixed-sized output files in order to avoid size related errors but there could be a better way to do it)
 
 Commits: 
