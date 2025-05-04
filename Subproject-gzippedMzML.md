@@ -5,7 +5,7 @@ Goals for this week: <PLEASE ADD>
 ### Worked on
 Member N.B.:
 
-Day1: Montag 2h 
+Day1: Montag 
 -Aktualisierung repo
 
 
