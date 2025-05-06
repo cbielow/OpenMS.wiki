@@ -24,6 +24,9 @@ Day2:
 Wir haben erneut Micro-Benchmarking durchgeführt und ein Gespräch mit Ihnen über die aktuelle Laufzeit der Funktion appendascii geführt. Zudem wurde appendascii in einem Toptool mit Optimierung getestet – leider ohne signifikanten Unterschied in der Performance
 
 Day3:
+Erweiterung der AVX2-Implementierung, sodass sie auch mit SSE2 kompatibel ist. Beide Varianten wurden mit einem externen Test außerhalb von OpenMS getestet.
+
 
 Day4:
+Test der alten und neuen Version von appendASCII mit dem von Ihnen bereitgestellten Google Benchmark.
 
