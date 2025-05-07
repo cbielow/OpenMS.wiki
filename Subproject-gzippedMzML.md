@@ -157,7 +157,7 @@ https://github.com/OpenMS/OpenMS/commit/64c04f3faa2b811795383c28f0deebeebc8b6f6b
 https://github.com/OpenMS/OpenMS/commit/cff34c95a936cc515dc4b5f567501259d23ad501
 
 06.05: 
-- removed validate section from Classtest as suggested, looked into pigz
+- removed validate section from Classtest as suggested, looked into pigz (was sick so couldn't do much, would make up for that in the coming days)
 
 Commits: 
 https://github.com/OpenMS/OpenMS/commit/92710e4fdd218de12b37d9394b590d274ed092d0
