@@ -70,6 +70,32 @@ Day6: 8h Sonntag
 Commits:
 
 
+5.5: 
+*Cache löschen, da Problem mit VSC Server installation
+*
+
+
+6.5 8h
+*Benchmarken, mit und ohne gz Zeiten notiert
+  1. Boost recht langsam 2 Minuten reine compress Zeit
+*Pigz testen 
+  1. Pigz via terminal getestet, Dauer 5-8 Sekunden
+*Entschieden eine Implementierung mit pigz als option
+*Pigz implementiert, prüfen ob pigz vorhanden, wenn ja use pigz sonst default boost
+  1. Es gibt noch Fehler beim stream, .gz nur 2.7mb gross
+Änderungen vorgenommen .gz jetzt 1.6kb gross
+
+Commit: 
+
+7.5 4h
+*Code gefixt, Datei wird jetzt richitg komprimiert
+  1. boost noch testen, mzml schreiben funktioniert.
+*Wir brauchen statt poppen eine andere Implementierung, da Windows dies nicht kann
+*Einlesen in _poppen
+*Implementierung von process für pigz
+
+
+
 
 
 
