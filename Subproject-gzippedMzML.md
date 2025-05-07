@@ -148,7 +148,7 @@ https://github.com/anjag01/OpenMS/commit/f1b7312b228fc4bf955dc8d02a46101e210ed8d
 05.05: 
 - benchmarked in build directory, new clean directory , used boost's best_speed parameter and benchmarked
 - removed debugs and definition of expected sizes and trailers from storeBuffer to see if it affected the speed(was just 3 secs faster)
-- looked into the current error invalid byte-sequence error, added header encoding in writeTo to see if it' help(it didn't so reverted it) and tested without compression
+- looked into the current error invalid byte-sequence error, added header encoding in writeTo to see if it'd help(it didn't so reverted it) and tested without compression
 
 Commits:
 https://github.com/OpenMS/OpenMS/commit/35cff7c89589896825b72c744bf651b987ae90a0
@@ -158,6 +158,7 @@ https://github.com/OpenMS/OpenMS/commit/cff34c95a936cc515dc4b5f567501259d23ad501
 
 06.05: 
 - removed validate section from Classtest as suggested, looked into pigz
+
 Commits: 
 https://github.com/OpenMS/OpenMS/commit/92710e4fdd218de12b37d9394b590d274ed092d0
 https://github.com/OpenMS/OpenMS/commit/b0d7f5a2efe20c1a4d29d58796cced83c56907f4
