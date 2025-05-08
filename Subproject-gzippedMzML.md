@@ -190,7 +190,15 @@ https://github.com/OpenMS/OpenMS/commit/92710e4fdd218de12b37d9394b590d274ed092d0
 https://github.com/OpenMS/OpenMS/commit/b0d7f5a2efe20c1a4d29d58796cced83c56907f4
 
 07.05: 
+- looked into Nils's pigz implementation in writeTo, enabled offsets when indexing in writeSpectrum_ und writeChromatogram_, tested the implementation (indexing was not supported), used boost::iostreams::filtering_ostream and counter in writeTo as suggested, replaced the PipeStreamBuf and popen logic with bp::opstream and bp::child (got errors related to declarations of use_pigz and c_idx so modified the code again), the test passed but pigz was still refusing to process the output file, updated the code to make it use pigz -c instead and write directly to the .gz file (code didn't work,build stopped)
 
+Commits: 
+https://github.com/anjag01/OpenMS/commit/ff0c47bf6cc513194f15aecb6c944c95a651ab20
+https://github.com/anjag01/OpenMS/commit/26d5734f5a1ea717ec53ca58e136459833573abe
+https://github.com/anjag01/OpenMS/commit/726fe576316129bbf3a6eaad39031876097756e9
+https://github.com/anjag01/OpenMS/commit/7762e9eaf51e8e18e38befba297dac9627b55983
+https://github.com/anjag01/OpenMS/commit/8a44a7ca5eb9fef45b95903c5077e6533acbf6c3
+https://github.com/anjag01/OpenMS/commit/a5e0eccdadbc6fe09ab187a0c2e46101300b430b
 
 
 
