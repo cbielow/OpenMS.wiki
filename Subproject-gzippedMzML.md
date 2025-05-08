@@ -200,5 +200,12 @@ https://github.com/anjag01/OpenMS/commit/7762e9eaf51e8e18e38befba297dac9627b5598
 https://github.com/anjag01/OpenMS/commit/8a44a7ca5eb9fef45b95903c5077e6533acbf6c3
 https://github.com/anjag01/OpenMS/commit/a5e0eccdadbc6fe09ab187a0c2e46101300b430b
 
+08.05:
+looked into _popen, went through Nil's implementation of pigz in writeTo and talked to him about it, benchmarked with that implementation, added a subsection Compression of mzML files as suggested
+
+Commit: 
+https://github.com/OpenMS/OpenMS/commit/dc031b84e803e4bb65757a28644bb77b7fa9c632
+
+
 
 
