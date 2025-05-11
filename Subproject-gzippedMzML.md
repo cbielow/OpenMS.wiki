@@ -94,7 +94,21 @@ Commit:
 *Einlesen in _poppen
 *Implementierung von process für pigz
 
+8.5 
+*Schreiben direkt in outputfile
+*best_speed für boost eingefügt, war nicht mehr vorhanden
+*_popen implementiert
+*Debuggen
+ - Fix von Segmentation fault und Fehler beim Anzeigen von Anzahl Chromatograms behoben
 
+9.5
+- Implementierung von -threads für pigz
+- Löschen von .tmp files aus openms
+- Revert Anpassungen im Code
+
+
+11.5
+- Einfügen von Änderungen aus den Kommentaren, aktuell noch Probleme beim kompilieren
 
 
 
