@@ -221,6 +221,12 @@ looked into _popen, went through Nil's implementation of pigz in writeTo and tal
 Commit: 
 https://github.com/OpenMS/OpenMS/commit/dc031b84e803e4bb65757a28644bb77b7fa9c632
 
+09.05 and 11.05: 
 
+added max_threads in pigz implementation as suggested and ran the test, forward declared the class basic_counter in MzMLHandler.h as suggested, removed definitions of expected sizes and trailers from storeBuffer(got buffer size related error), worked on the documentation for the project 
 
+Commits: 
+https://github.com/OpenMS/OpenMS/commit/64ad5094e5d6d041f96f23500a8f49442ffd357b
+https://github.com/OpenMS/OpenMS/commit/0be3059ca25bf1dcbeae8ef1c0bf1b0bbf86ae29
+https://github.com/OpenMS/OpenMS/commit/36212b6ce4d4b8a9aa6a0b2f3fff3da2c77e4706
 
