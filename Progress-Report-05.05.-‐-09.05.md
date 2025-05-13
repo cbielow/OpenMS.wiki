@@ -15,3 +15,18 @@ Tag3:
 -> XOR Problemlösung nach dem Meeting nochmal nachvollzogen aufgezeichnet und verstanden und geguckt welche Funktionen ich dafür brauche. Pseudocode geschrieben
 Tag4:
 XOR Abbruchbedingung implementiert. Angefangen Programm zu testen bugs zu entfernen und neue entstehende Probleme behoben und Test angepasst. Versucht mit GoogleBenchmarks die Neue Implementierung zu benchmarken aber es gab ein Problem mit der Abbruch Bedingung des while loops in isAscii
+
+
+Fares: 
+
+Tag 1:
+Besprechung mit Bela zur geplanten Änderung der StringLen Funktion. Wir haben die Vorgehensweise sowie mögliche Randfälle diskutiert.
+
+Tag 2:
+Meeting mit Ihnen zum Problem Hotspot. Dabei haben wir auch die StringLen Funktion betrachtet (wirkt sich nur mit 0.5 % auf die Gesamtlaufzeit aus, kann man aber trozdem verbessern). Außerdem Analyse des Problems mit std::string_view und kleine Recherche zum Unterschied zwischen der Verwendung eines std::string_view Objekts und einem normalen String in der Funktion addSpectrumMetadata. Zudem auch, was genau string_view-Literals sind.
+
+Tag 3:
+Vergleichstests der Funktion vor und nach der Umstellung auf string_view, sowohl mit als auch ohne dessen Verwendung. Tests durchgeführt mit dem FileConverter und einer großen Datei (15 GB, nicht auf Scratch). Parallel dazu Weiterarbeit an der appendASCII Funktion, inklusive kleiner Anpassungen und Kommentierung/Dokumentation des Codes.
+
+Tag 4:
+Aktuellen Stand der StringLen Implementierung mit Bela besprochen. Versuch, Benchmarks mit Google Benchmark durchzuführen, dabei traten jedoch einige Probleme auf. 
