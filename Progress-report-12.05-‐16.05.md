@@ -13,3 +13,12 @@ Tag2:
 - Dokumentation geschrieben
 - StringView nochmal getestet einmal mit einer Großen Datei einmal mit einer etwas kleineren
 -Anpassungen Vorgenommen und nochmal gebenchmarkt
+
+
+Fares: 
+
+Tag 1:
+Weiterentwicklung der StringLen Funktion. Wir haben die neue Implementierung von Bela getestet und debuggt.
+
+Tag 2:
+Durchführung von Benchmarks der appendASCII Funktion mithilfe von ToppTools mit drei unterschiedlich großen Dateien. Die Ergebnisse wurden dokumentiert. Nach dem Meeting mit Ihnen haben wir die Funktion analysiert und geschaut wie oft appenascii genutzt wird ( in 99.99 % der Fälle). Anschließend weitere Benchmarks mit den Tools FileInfo und FileConverter durchgeführt. Zudem wurden die string_view Änderungen erneut mit der großen MzML Datei (15 GB) auf Scratch getestet. Dokumentation von der Laufzeit + Flame Graphs.
