@@ -230,3 +230,37 @@ https://github.com/OpenMS/OpenMS/commit/64ad5094e5d6d041f96f23500a8f49442ffd357b
 https://github.com/OpenMS/OpenMS/commit/0be3059ca25bf1dcbeae8ef1c0bf1b0bbf86ae29
 https://github.com/OpenMS/OpenMS/commit/36212b6ce4d4b8a9aa6a0b2f3fff3da2c77e4706
 
+12.05: 
+added num_threads in writeTo, reverted it, modified writeFooter, looked into pimpl and dynamic compression
+
+Commits:
+https://github.com/OpenMS/OpenMS/commit/1a9011d019b1e73c8ad2eafbdd73e8b896aaa7ed
+https://github.com/OpenMS/OpenMS/commit/129db2ff4a68c4902164c5419cc10acddc6f8e62
+
+13.05:
+tried to figure out the buffer size related error(made several changes related to indexing in writeTo, writeFooter_, storeBuffer and test file to tackle it), removed duplicate offsets from writeTo as suggested, looked into Nils's dynamic compression and pimpl in writeTo and added it to my repository
+
+Commits: 
+https://github.com/OpenMS/OpenMS/commit/40f03dac5d5e8001a9f0d590f5456d6c0f4299a2
+https://github.com/OpenMS/OpenMS/commit/8c6965fc0ef63a5ebbb61460844572986cce109a
+
+14.05:
+fixed some errors in writeTo, added pimpl in writeHeader, writeSpectra_, and writeChromatogram_, tried to run the test, got some issues related to Boost::filesystem during cmake (so added it in CMakeLists.txt), set boost to stop using static libraries, cmake was throwing a lot of errors related to boost and some other liibraries (probably cause i messed up some cmake files), set some more explicit flags to run cmake, went through the other group's PR
+
+Commits: 
+https://github.com/anjag01/OpenMS/commit/9835e78d5ca1ddfc7b9e92cab0f11f05b26db9c8
+https://github.com/anjag01/OpenMS/commit/152b433fa13b69b232fcd9afef99e163864c61f6
+https://github.com/anjag01/OpenMS/commit/79157c4ca3c33432c9801d76629e1f7875f0180b
+
+15.05:
+set cmake -fPIC on, set some flags in includes.cmake, modified writeTo to use _popen/popen again, fixed some issues in writeFooter_ in MzMLHandlerHelper, added impl in offsets in writeSpectra_ and writeChromatogram_, added impl in delegated c'tor in handler file, removed header encoding from storeBuffer, modified header encoding and substring length in test file based on expected output, added debugs in safeparse_ and test file to figure out the cause of parse error, compression returned empty files
+
+Commits: 
+https://github.com/OpenMS/OpenMS/commit/7b7687efaf16de2f033c4c740d49ab3526741b02
+https://github.com/OpenMS/OpenMS/commit/640a1749e1ae99e594435cec7168108dc724dfb8
+https://github.com/OpenMS/OpenMS/commit/b396b838ef295b318708e735c722302417b79fc6
+https://github.com/OpenMS/OpenMS/commit/9a44950a903c40d4144f24b0f04bd90fdae125a4
+https://github.com/OpenMS/OpenMS/commit/e53a4ee6a334f1d9b8c6a4e6cb66868861478aa6
+https://github.com/OpenMS/OpenMS/commit/0bae9145674b482fb6ce1ee0cde49e6a9c900d68
+
+
