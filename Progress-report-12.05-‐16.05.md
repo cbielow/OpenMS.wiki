@@ -14,6 +14,18 @@ Tag2:
 - StringView nochmal getestet einmal mit einer Großen Datei einmal mit einer etwas kleineren
 -Anpassungen Vorgenommen und nochmal gebenchmarkt
 
+Tag3 
+- Habe strLen Funktion nach Bug untersucht und nachdem ich den bug gefunden habe den bug ausgebessert , sodass er nun alle tests passed
+- gesamten Code den Conventions angepasst und kommentiert. 
+- Pull Request an Bielows Repository gestellt. 
+
+Tag4: 
+- Technische Probleme mit der Remote Verbindung von VSCode mit Nero gehabt. Versucht dies zu fixen. 
+- Test geschrieben für Case der alten Code zum Fallen gebracht hat und die neue Implementierung passed. Datentypen (von int -> size_t) einiger interne Berechnungen der strLength Funktion angepasst, um potentielle Fehler die by implicit casts entstehen können zu vermeiden und damit der Code kontinuierlicher zu machen.
+- Code der anderen Gruppe angeguckt
+- Mit anderer Gruppe besprochen, Kommentare für besseres Verständnis in den Code eingefügt. 
+- Finalen Pullrequest gestellt
+
 
 Fares: 
 
